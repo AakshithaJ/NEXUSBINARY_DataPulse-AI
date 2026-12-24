@@ -1,0 +1,7 @@
+﻿timestamp,pipeline,records_processed,expected_records,execution_time_seconds,expected_execution_time_seconds,status
+10:00,Pipeline_A,10000,10000,12,15,success
+10:01,Pipeline_A,9800,10000,14,15,success
+10:02,Pipeline_A,2000,10000,65,15,success
+10:03,Pipeline_B,9000,9000,11,15,success
+10:04,Pipeline_B,0,9000,0,15,failed
+10:05,Pipeline_C,15000,10000,10,15,success

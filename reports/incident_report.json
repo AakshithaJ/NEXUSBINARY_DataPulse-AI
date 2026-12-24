@@ -1,0 +1,132 @@
+{
+    "system": "DataPulse AI",
+    "report_type": "Incident Intelligence Report",
+    "generated_at": "2026-12-24T22:20:48",
+    "total_metrics": 6,
+    "total_logs": 2,
+    "total_incidents": 2,
+    "incidents": [
+        {
+            "incident_id": "Pipeline_A_10:02",
+            "pipeline": "Pipeline_A",
+            "timestamp": "10:02",
+            "severity": "HIGH",
+            "signals": [
+                {
+                    "type": "volume_drop",
+                    "description": "Processed record count is below 70% of expected volume",
+                    "severity": "HIGH"
+                },
+                {
+                    "type": "execution_delay",
+                    "description": "Execution time is more than twice the expected time",
+                    "severity": "HIGH"
+                }
+            ],
+            "root_cause": "Database connection timeout",
+            "failure_domain": "Database",
+            "confidence": 0.9,
+            "evidence": [
+                {
+                    "timestamp": "10:02",
+                    "pipeline": "Pipeline_A",
+                    "level": "ERROR",
+                    "message": "Database connection timeout during ingestion"
+                }
+            ],
+            "evidence_count": 1
+        },
+        {
+            "incident_id": "Pipeline_B_10:04",
+            "pipeline": "Pipeline_B",
+            "timestamp": "10:04",
+            "severity": "CRITICAL",
+            "signals": [
+                {
+                    "type": "pipeline_failure",
+                    "description": "Pipeline execution reported failure",
+                    "severity": "CRITICAL"
+                }
+            ],
+            "root_cause": "Missing source file",
+            "failure_domain": "Data Source",
+            "confidence": 0.95,
+            "evidence": [
+                {
+                    "timestamp": "10:04",
+                    "pipeline": "Pipeline_B",
+                    "level": "ERROR",
+                    "message": "Source file not found. Pipeline execution failed"
+                }
+            ],
+            "evidence_count": 1
+        }
+    ],
+    "timeline": [
+        {
+            "timestamp": "10:00",
+            "pipeline": "Pipeline_A",
+            "event_type": "METRIC",
+            "description": "Status: success, Records: 10000/10000, Execution: 12 seconds"
+        },
+        {
+            "timestamp": "10:01",
+            "pipeline": "Pipeline_A",
+            "event_type": "METRIC",
+            "description": "Status: success, Records: 9800/10000, Execution: 14 seconds"
+        },
+        {
+            "timestamp": "10:02",
+            "pipeline": "Pipeline_A",
+            "event_type": "ANOMALY",
+            "description": "Status: success, Records: 2000/10000, Execution: 65 seconds"
+        },
+        {
+            "timestamp": "10:02",
+            "pipeline": "Pipeline_A",
+            "event_type": "LOG",
+            "description": "Database connection timeout during ingestion"
+        },
+        {
+            "timestamp": "10:03",
+            "pipeline": "Pipeline_B",
+            "event_type": "METRIC",
+            "description": "Status: success, Records: 9000/9000, Execution: 11 seconds"
+        },
+        {
+            "timestamp": "10:04",
+            "pipeline": "Pipeline_B",
+            "event_type": "ANOMALY",
+            "description": "Status: failed, Records: 0/9000, Execution: 0 seconds"
+        },
+        {
+            "timestamp": "10:04",
+            "pipeline": "Pipeline_B",
+            "event_type": "LOG",
+            "description": "Source file not found. Pipeline execution failed"
+        },
+        {
+            "timestamp": "10:05",
+            "pipeline": "Pipeline_C",
+            "event_type": "METRIC",
+            "description": "Status: success, Records: 15000/10000, Execution: 10 seconds"
+        }
+    ],
+    "dependency_impact": [
+        {
+            "pipeline": "Pipeline_A",
+            "potentially_affected_pipelines": [
+                "Pipeline_B",
+                "Pipeline_C"
+            ],
+            "impact_count": 2
+        },
+        {
+            "pipeline": "Pipeline_B",
+            "potentially_affected_pipelines": [
+                "Pipeline_C"
+            ],
+            "impact_count": 1
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+﻿{
+    "dependencies": {
+        "Pipeline_A": ["Pipeline_B"],
+        "Pipeline_B": ["Pipeline_C"],
+        "Pipeline_C": []
+    }
+}

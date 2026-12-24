@@ -1,0 +1,14 @@
+﻿[
+    {
+        "timestamp": "10:02",
+        "pipeline": "Pipeline_A",
+        "level": "ERROR",
+        "message": "Database connection timeout during ingestion"
+    },
+    {
+        "timestamp": "10:04",
+        "pipeline": "Pipeline_B",
+        "level": "ERROR",
+        "message": "Source file not found. Pipeline execution failed"
+    }
+]
