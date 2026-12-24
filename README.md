@@ -123,3 +123,9 @@ The report includes detected incidents, root-cause findings, evidence, confidenc
 ## Team
 
 NEXUSBINARY
+
+## 🎥 Project Demo
+
+Watch our DataPulse AI live demonstration:
+
+[▶️ Watch the Demo Video]https://youtu.be/z-TZ5oJZ4eE
