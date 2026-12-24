@@ -138,3 +138,6 @@ NEXUSBINARY
 Watch our DataPulse AI live demonstration:
 
 [▶️ Watch the Demo Video]https://youtu.be/z-TZ5oJZ4eE
+
+## PRESENTATION:
+https://drive.google.com/drive/folders/1ZV5hdVa9vKrF58oD9ALE_X0M1VfsMR7f
