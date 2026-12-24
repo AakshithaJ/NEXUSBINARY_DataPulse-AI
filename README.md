@@ -74,7 +74,8 @@ DataPulse-AI/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+ git clone https://github.com/AakshithaJ/NEXUSBINARY_DataPulse-AI.git
+cd NEXUSBINARY_DataPulse-AI
 ```
 
 Navigate to the project:
@@ -93,8 +94,11 @@ Run tests:
 
 ```bash
 python -m unittest discover -s tests -v
-```
 
+```
+python -m pip install -r requirements.txt
+python main.py
+python -m streamlit run app.py
 ## Output
 
 The system generates:
@@ -123,6 +127,11 @@ The report includes detected incidents, root-cause findings, evidence, confidenc
 ## Team
 
 NEXUSBINARY
+## Team NEXUSBINARY
+
+- Raghavi V
+- Aakshitha J
+- Rinu Sunsigha
 
 ## 🎥 Project Demo
 
