@@ -141,4 +141,3 @@ Watch our DataPulse AI live demonstration:
 
 ## PRESENTATION:
 https://drive.google.com/drive/folders/1ZV5hdVa9vKrF58oD9ALE_X0M1VfsMR7f
-level 2: final ppt:https://drive.google.com/drive/folders/1ZV5hdVa9vKrF58oD9ALE_X0M1VfsMR7f
